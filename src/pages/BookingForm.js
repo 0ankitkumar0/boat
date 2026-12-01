@@ -55,7 +55,8 @@ const BookingForm = () => {
       }
     }
 
-    if (guests < 1) {
+    if ( isNaN(guests) || guests < 1 || guests === "") 
+    {
       newErrors.guests = "Must have at least 1 guest";
     } else if (guests > boat.capacity) {
       newErrors.guests = `Maximum capacity is ${boat.capacity} guests`;

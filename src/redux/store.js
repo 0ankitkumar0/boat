@@ -1,4 +1,4 @@
-import { createStore } from "redux";
+import { createStore  } from "redux";
 import bookingReducer from "./bookingReducer";
 
 const store = createStore(

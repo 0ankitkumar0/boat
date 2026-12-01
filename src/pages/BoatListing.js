@@ -13,11 +13,10 @@ const BoatListing = () => {
   const [availability, setAvailability] = useState("All");
 
   // Showing loading state for 1 second
-  useEffect(() => {
-    setTimeout(() => {
-      setLoading(false);
-    }, 1000);
-  }, []);
+  useEffect(() => 
+    {
+    setTimeout(() => {setLoading(false);}, 1000);
+    }, []);
 
   // Search input
   const handleSearch = (event) => {

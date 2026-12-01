@@ -1,4 +1,5 @@
-* {
+* 
+{
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -451,7 +452,8 @@ body {
 }
 
 /* Mobile */
-@media (max-width: 600px) {
+@media (max-width: 600px) 
+{
   .App {
     padding: 15px;
   }
